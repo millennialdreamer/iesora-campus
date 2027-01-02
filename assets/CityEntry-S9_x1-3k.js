@@ -1,1 +1,0 @@
-import{r as e,c as o,s as a}from"./index-B3W5dHtE.js";import{f as r}from"./want-DFvB_63E.js";function n(){return e.useEffect(()=>{const t=location.hash.length>1?o(r(location.hash)):void 0;history.replaceState(t?{iesoraCity:t}:{},"",a("/explore/")),window.dispatchEvent(new PopStateEvent("popstate"))},[]),null}export{n as default};
